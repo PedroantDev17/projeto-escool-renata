@@ -317,6 +317,7 @@ input[type="submit"]:hover{
 
 footer{
     display: grid;
+    justify-items: center;
     justify-content: center;
     color: rgb(43, 109, 230);
 }
@@ -328,6 +329,34 @@ footer{
   align-items: center;
   cursor: pointer;
   gap: 8px;
+}
+footer div.plataformas {
+    display: flex;
+    
+}
+
+footer img {
+    width: 20px;
+    margin-right: 10px;
+}
+footer a {
+    color: rgb(11, 53, 131);
+    text-decoration: none;
+    padding: 5.5px;
+    display: flex;
+    font-size: 15px;
+   margin: 5.0px;
+
+}
+footer a:hover {
+    color:  rgb(43, 109, 230);
+    text-decoration: none;
+    padding: 5.5px;
+    display: flex;
+    font-size: 15px;
+   margin: 5.0px;
+   transition: 0.5s;
+
 }
 
 .avatar {
@@ -586,3 +615,4 @@ nav > ul > li {
     font-size: 14px;
     margin-top: auto;
 }
+
