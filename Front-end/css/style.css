@@ -338,6 +338,7 @@ footer div.plataformas {
 footer img {
     width: 20px;
     margin-right: 10px;
+    border-radius: 10px;
 }
 footer a {
     color: rgb(11, 53, 131);
