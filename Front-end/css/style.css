@@ -564,6 +564,28 @@ nav > ul > li {
     font-weight: 500;
 }
 
+/* footer */
+footer div.plataformas {
+    display: grid;
+    
+}
+
+footer img {
+    width: 20px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+footer a {
+    color: rgb(11, 53, 131);
+    text-decoration: none;
+   
+
+}
+footer a:hover {
+    color:  rgb(43, 109, 230);
+    text-decoration: none;
+   
+}
     
 }
 
