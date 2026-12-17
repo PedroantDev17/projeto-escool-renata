@@ -339,6 +339,7 @@ footer img {
     width: 20px;
     margin-right: 10px;
     border-radius: 10px;
+    
 }
 footer a {
     color: rgb(11, 53, 131);
@@ -347,6 +348,7 @@ footer a {
     display: flex;
     font-size: 15px;
    margin: 5.0px;
+   height: 22px;
 
 }
 footer a:hover {
@@ -566,16 +568,20 @@ nav > ul > li {
 
 /* footer */
 footer div.plataformas {
-    display: grid;
+   display: grid;
+    justify-items: center;
+    grid-auto-flow: row;
     
 }
 
 footer img {
     width: 20px;
+    height: 20px;
     margin-right: 10px;
     border-radius: 10px;
 }
 footer a {
+    align-items: center;
     color: rgb(11, 53, 131);
     text-decoration: none;
    
